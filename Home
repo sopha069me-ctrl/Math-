@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>គេហទំព័រសាមញ្ញ</title>
+    <style>
+        body {
+            font-family: 'Khmer OS', Arial, sans-serif;
+            background-color: #f0f8ff;
+            margin: 0; padding: 20px;
+            text-align: center;
+            color: #333;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px 0;
+            font-size: 2rem;
+            font-weight: bold;
+        }
+        main {
+            margin-top: 40px;
+        }
+        button {
+            background-color: #4CAF50;
+            border: none;
+            color: white;
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: background-color 0.3s ease;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        #message {
+            margin-top: 30px;
+            font-size: 1.5rem;
+            color: #2e7d32;
+        }
+    </style>
+</head>
+<body>
+    <header>សូមស្វាគមន៍មកកាន់គេហទំព័ររបស់ខ្ញុំ</header>
+    <main>
+        <p>នេះគឺជាគំរូគេហទំព័រសាមញ្ញមួយ។</p>
+        <button onclick="showMessage()">ចុចទីនេះដើម្បីមើលសារ</button>
+        <div id="message"></div>
+    </main>
+
+    <script>
+        function showMessage() {
+            const msgDiv = document.getElementById('message');
+            msgDiv.textContent = 'សួស្តី! នេះគឺសារពី website របស់អ្នក។';
+        }
+    </script>
+</body>
+</html>
